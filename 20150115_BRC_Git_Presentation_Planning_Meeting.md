@@ -24,7 +24,7 @@
     * bad: "we can use this for our papers"
 
 ## What Git is good for:
-* wht were you thinking 6 months ago, or what was Joe Fellow thinking...
+* What were you thinking 6 months ago, or what was Joe Fellow thinking...
 * Spreadsheets that have evolutionary process.
 * text in text editor without formatting.
 * Wiki-type documents
@@ -57,5 +57,5 @@
 * not a competition, usecases.
 
 ## Substrate for collaborating on this presentation:
-* eat out own dog food! Use Git!
+* eat our own dog food! Use Git!
 * google docs?
